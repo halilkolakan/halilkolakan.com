@@ -1,0 +1,94 @@
+const config = require('./developer.json').tr
+const siteTitle = `${config.name} | ${config.role}`
+const siteUrl = 'https://halilkolakan.com'
+
+
+/*
+ * Nuxt 3 Config File
+ Usage: https://nuxt.com/docs/api/configuration/nuxt-config
+ */
+export default defineNuxtConfig({
+  compatibilityDate: '2025-02-28',
+  devtools: { enabled: true },
+  /**
+   * * App Config
+   * app config: https://nuxt.com/docs/api/configuration/nuxt-config#app
+   * head config: https://nuxt.com/docs/api/configuration/nuxt-config#head
+   * meta config: https://nuxt.com/docs/getting-started/seo-meta
+   * pageTransition config: https://nuxt.com/docs/getting-started/transitions#transitions
+   * TODO: Add more meta tags for SEO
+   * TODO: Add tags for social media sharing
+   * TODO: Migrate apple-touch-icon config to manifest.json
+   */
+  app: {
+    head: {
+      htmlAttrs: {
+        lang: 'tr', // Initial language; the UI can switch to English.
+      },
+      title: siteTitle, // App window nav title
+      meta: [
+        { charset: 'utf-8' },
+        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+        { name: 'description', content: config.metaDescription },
+        { name: 'author', content: config.name },
+        { name: 'keywords', content: 'Halil Kolakan, Full Stack Developer, frontend, mobil uygulama, React Native, TypeScript, Node.js, SEO' },
+        { name: 'robots', content: 'index, follow' },
+        { property: 'og:type', content: 'website' },
+        { property: 'og:site_name', content: config.name },
+        { property: 'og:title', content: siteTitle },
+        { property: 'og:description', content: config.metaDescription },
+        { property: 'og:url', content: siteUrl },
+        { property: 'og:locale', content: 'tr_TR' },
+        { name: 'twitter:card', content: 'summary' },
+        { name: 'twitter:title', content: siteTitle },
+        { name: 'twitter:description', content: config.metaDescription },
+        { name: 'theme-color', content: '#010C15' },
+      ],
+      link: [
+        { rel: 'manifest', href: '/pwa/manifest.json' },
+        { rel: 'apple-touch-icon', href: '/pwa/icons/apple-touch-icon.png' },
+      ],
+    },
+  },
+
+  /**
+   * * Nuxt 3 Modules
+   * Official modules: https://nuxt.com/modules
+   */
+  modules: [
+    '@nuxtjs/tailwindcss',
+  ],
+
+  components: {
+    dirs: [
+      '~/components',
+    ],
+  },
+  
+  /**
+   * * Tailwind CSS Config
+   * Options: https://tailwindcss.nuxt.dev/getting-started/options/
+   * Docs: https://tailwindcss.nuxt.dev
+   */
+  tailwindcss: {
+    cssPath: '~/assets/tailwind.css',
+    configPath: 'tailwind.config',
+    exposeConfig: true, // true to resolve the tailwind config in runtime. https://tailwindcss.nuxt.dev/getting-started/options/#exposeconfig
+    injectPosition: 0,
+    viewer: false,
+  },
+
+  /**
+   * * Runtime Config (Environment Variables)
+   * Usage: https://nuxt.com/docs/guide/going-further/runtime-config
+   */
+  runtimeConfig: {
+    // The private keys which are only available server-side
+    apiSecret: '123',
+    // Keys within public are also exposed client-side
+    public: {
+      apiBase: '/api',
+
+    }
+  }
+})
