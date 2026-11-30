@@ -2,95 +2,453 @@
   "tr": {
     "name": "Halil Kolakan",
     "logo_name": "halil-kolakan",
-    "role": "Frontend & Mobile Developer",
-    "metaDescription": "Halil Kolakan; frontend ve mobil geliştirme, SEO, otomasyon ve yazılım mimarisi konularında deneyimli Full Stack Geliştirici.",
+    "role": "Full-Stack & Mobile Developer",
+    "metaDescription": "Halil Kolakan — TypeScript, React, Next.js, React Native, Node.js, .NET 8 ve PostgreSQL ile uçtan uca web, mobil ve dağıtık backend uygulamaları geliştiren Full-Stack & Mobile Developer.",
+    "cvUrl": "/cv/Halil_Kolakan_CV_TR.pdf",
     "about": {
       "sections": {
         "professional-info": {
           "title": "professional-info",
-          "icon": "icons/info-professional.svg",
+          "icon": "/icons/info-professional.svg",
           "info": {
-            "experience": { "title": "experience", "description": "<br>Web ve mobil platformlarda yenilikçi çözümler üreten, SEO, otomasyon ve yazılım mimarisi konularında deneyimli Full Stack Geliştirici. Alp Teknik bünyesinde yürüttüğüm ticari odaklı web projeleri ve Güngören Belediyesi'ndeki yazılım mentorlüğü rollerinde edindiğim tecrübelerle, bir fikri ürüne dönüştüren tüm yaşam döngüsünü yönetebiliyorum. Kendi geliştirdiğim uçtan uca projelerle teknik kapasitemi ticari hedeflerle harmanlayarak kalıcı değer üretmeye odaklanıyorum." },
-            "hard-skills": { "title": "hard-skills", "description": "<br><strong>Diller ve Frontend/Mobil</strong><br><strong>TypeScript</strong>, <strong>JavaScript</strong>, <strong>HTML</strong>, <strong>CSS</strong>, <strong>React Native</strong>, <strong>Expo</strong>.<br><br><strong>Backend ve Mimari</strong><br><strong>Node.js</strong>, <strong>PostgreSQL</strong>, <strong>Supabase</strong>, <strong>Prisma ORM</strong>.<br><br><strong>DevOps & Infrastructure</strong><br><strong>cPanel</strong>, <strong>SSL Management</strong>, <strong>Vercel</strong>, <strong>Cloudflare</strong>, <strong>Git/GitHub</strong>.<br><br><strong>Otomasyon & Özel Araçlar</strong><br><strong>Make</strong>, <strong>n8n</strong>, <strong>OpenAI API</strong>, <strong>GoLogin</strong>, <strong>GitHub Copilot</strong> (Architecture Design).<br><br><strong>Büyüme ve Pazarlama</strong><br><strong>SEO</strong>, <strong>Google Ads</strong>, <strong>Web Analytics</strong>." },
-            "soft-skills": { "title": "soft-skills", "description": "<br>Problem Çözme, Hızlı Çözüm Üretme, Takım Çalışması, Liderlik, Detay Odaklılık, Zaman Yönetimi." },
-            "work-experience": { "title": "work-experience", "description": "<br>Güngören Belediyesi | 2025 - 2026<br>Belediye bünyesinde yazılım süreçlerine destek sağlandı ve mentorluk faaliyetleri yürütüldü.<br><br>Alp Teknik | 2026 - 2026<br>cPanel üzerinden sunucu yapılandırmaları, SSL sertifika kurulumları ve alan adı yönetimleri dahil olmak üzere 150'den fazla web sitesinin uçtan uca kurulumu gerçekleştirildi. Google Ads kampanyaları yönetildi ve organik büyüme için SEO stratejileri uygulandı. İş süreçlerini otomatize etmek için gerekli araçların entegrasyonu sağlandı." }
+            "experience": {
+              "title": "experience",
+              "description": "<br>TypeScript, React, Next.js, React Native (Expo), Node.js, C# (.NET 8) ve PostgreSQL teknolojileriyle uçtan uca web, mobil ve dağıtık backend uygulamaları geliştiriyorum. Alp Teknik'te 150'den fazla ticari web sitesinin kurulum, Cloudflare/SSL altyapı, teknik SEO ve süreç otomasyonu operasyonlarını yönettim; Güngören Belediyesi bünyesindeki ALT+TAB Kuluçka Merkezi'nde yazılım destek ve mentorluk rolü üstlendim."
+            },
+            "hard-skills": {
+              "title": "hard-skills",
+              "description": "<br><strong>Programlama Dilleri</strong><br><strong>TypeScript</strong>, <strong>JavaScript (ES6+)</strong>, <strong>C#</strong>, <strong>SQL</strong>, <strong>HTML5</strong>, <strong>CSS3</strong>.<br><br><strong>Frontend &amp; Mobil</strong><br><strong>React</strong>, <strong>Next.js</strong>, <strong>React Native</strong>, <strong>Expo</strong>, <strong>Zustand</strong>, <strong>React Flow</strong>.<br><br><strong>Backend &amp; Veritabanı</strong><br><strong>Node.js</strong>, <strong>Express.js</strong>, <strong>.NET 8</strong>, <strong>REST API</strong>, <strong>WebSockets (Socket.io)</strong>, <strong>PostgreSQL</strong>, <strong>MySQL</strong>, <strong>Supabase</strong>, <strong>Prisma ORM</strong>, <strong>Redis</strong>, <strong>BullMQ</strong>.<br><br><strong>DevOps &amp; Altyapı</strong><br><strong>Docker</strong>, <strong>Git/GitHub</strong>, <strong>Vercel</strong>, <strong>Cloudflare</strong> (DNS, SSL/TLS), <strong>cPanel</strong>, <strong>OpenTelemetry</strong>.<br><br><strong>Otomasyon &amp; Yapay Zekâ</strong><br><strong>OpenAI API</strong>, <strong>Google Gemini API</strong>, <strong>n8n</strong>, <strong>Make</strong>, <strong>Teknik SEO</strong>, <strong>Google Analytics</strong>, <strong>Google Ads</strong>."
+            },
+            "soft-skills": {
+              "title": "soft-skills",
+              "description": "<br>Problem Çözme, Hızlı Öğrenme, Sistem Düşüncesi, Takım Çalışması, Mentorluk, Detay Odaklılık ve Zaman Yönetimi."
+            },
+            "work-experience": {
+              "title": "work-experience",
+              "description": "<br><strong>Alp Teknik — Web Geliştirici</strong><br>Ocak 2026 – Temmuz 2026 | İstanbul<br>• cPanel sunucu yapılandırması, alan adı yönlendirme ve SSL kurulumları dahil 150'den fazla ticari web sitesinin uçtan uca kurulum, yayına alma ve bakım süreçlerini yönettim.<br>• Cloudflare DNS/güvenlik ayarları, Google Tag Manager, teknik SEO ve Google Ads optimizasyonlarıyla ticari web ağının performansını artırdım.<br>• n8n, Make ve OpenAI API entegrasyonlarıyla tekrarlayan operasyonel iş akışlarını otomatize ettim.<br><br><strong>Güngören Belediyesi (ALT+TAB Kuluçka Merkezi) — Yazılım Destek &amp; Mentor (Yarı Zamanlı)</strong><br>Mayıs 2025 – Şubat 2026 | İstanbul<br>• İstanbul Valiliği programı kapsamında yönlendirildiğim ALT+TAB Kuluçka Merkezi bünyesinde yazılım süreçlerine teknik destek sağladım.<br>• Katılımcılara yazılım geliştirme temelleri, hata ayıklama ve proje geliştirme süreçlerinde mentorluk yaptım."
+            }
           }
         },
         "personal-info": {
           "title": "personal-info",
-          "icon": "icons/info-personal.svg",
+          "icon": "/icons/info-personal.svg",
           "info": {
-            "bio": { "title": "bio", "description": "<br>Web ve mobil platformlarda çözümler üreten bir Full Stack Developer'ım. TypeScript, JavaScript, HTML, CSS ve C# ile frontend geliştirme; Node.js, PostgreSQL, Supabase ve Prisma ORM ile backend ve veritabanı geliştirme yapıyorum. React Native mobil uygulama geliştirici olarak Expo ve Supabase kullanarak fikirleri uçtan uca çalışan ürünlere dönüştürüyorum.<br><br>Öne çıkan projem Parma; Türkiye pazarında benzeri olmayan, dinamik fiyatlandırmalı bir C2C pazaryeri mobil uygulamasıdır. Parma'nın teknik mimarisini, arayüz tasarımını ve veritabanı yapısını React Native, Expo, Supabase, JavaScript ve TypeScript kullanarak tek başıma, sıfırdan kurdum. Rekabet nedeniyle uygulamanın iş mantığına ait detaylar gizli tutulmaktadır.<br><br>Alp Teknik'te cPanel üzerinden 150'den fazla web sitesinin kurulumunu; SSL sertifikaları ve alan adı yönetimleri dahil olmak üzere uçtan uca gerçekleştirdim. Google Ads yönetimi yaptım, organik büyüme için SEO stratejileri uyguladım ve iş süreçlerini otomatikleştiren araçları entegre ettim. Bu deneyim, beni yalnızca geliştirme değil, SEO uzmanlığı, dijital büyüme ve operasyonel altyapı tarafında da üretim yapabilen bir geliştirici olarak konumlandırıyor.<br><br>Güngören Belediyesi'nde yazılım süreçlerine destek verdim ve mentorluk faaliyetleri yürüttüm. Trakya Üniversitesi'nde Bilgisayar Programcılığı eğitimime uzaktan devam ediyor, 42 Istanbul Yazılım Geliştirme Programı'ndaki eğitimimi ise dondurulmuş olarak sürdürüyorum." },
-            "interests": { "title": "interests", "description": "<br><strong>Mobil Uygulama Geliştirme</strong><br>React Native ve Expo ile Parma gibi iOS, Android ve Web hedeflerine yönelik uçtan uca mobil ürünler geliştiriyorum.<br><br><strong>Backend & Veritabanı</strong><br>Node.js, PostgreSQL, Supabase ve Prisma ORM kullanarak API, veri modeli ve uygulama altyapıları kuruyorum. GitHub profilimdeki otel-api projesi, otel ve rezervasyon alanına yönelik backend API geliştirme deneyimimi gösteriyor.<br><br><strong>Web Altyapısı & DevOps</strong><br>cPanel, SSL, Cloudflare ve Vercel ile web sitelerinin sunucu, güvenlik, DNS ve yayınlama süreçlerini yönetiyorum. Alp Teknik'te 150'den fazla web sitesinin uçtan uca kurulumunu gerçekleştirdim.<br><br><strong>Otomasyon</strong><br>Make, n8n ve OpenAI API ile tekrarlanan iş süreçlerini otomatikleştiren araçlar ve entegrasyonlar geliştiriyorum.<br><br><strong>Dijital Büyüme</strong><br>SEO, Google Ads yönetimi ve Web Analytics deneyimimi teknik servis web ağları ve ticari satış hedefleriyle birlikte kullanıyorum.<br><br><strong>GitHub ve Proje Altyapısı</strong><br>halilkolakan GitHub profilimdeki MyFinancial (C#/.NET tabanlı finansal CRM), project-base (JavaScript proje altyapısı), otel-api (JavaScript backend API), web-site ve web (HTML kurumsal web çalışmaları) projeleri; C#/.NET, JavaScript ve HTML/CSS ile hem backend hem frontend tarafında çalıştığımı gösteriyor." },
-            "education": { "title": "education", "description": "<br>Trakya Üniversitesi<br>08/2024 - Devam Ediyor<br>Bilgisayar Programcılığı (Uzaktan Eğitim)<br><br>42 Istanbul<br>04/2024 - Donduruldu<br>Yazılım Geliştirme Programı", "files": { "trakya-universitesi": "Bilgisayar Programcılığı (Uzaktan Eğitim) | 08/2024 - Devam Ediyor", "42-istanbul": "Yazılım Geliştirme Programı | 04/2024 - Donduruldu" } },
-            "languages": { "title": "languages", "description": "<br>Türkçe: Ana dil<br>İngilizce: Orta seviye" }
+            "bio": {
+              "title": "bio",
+              "description": "<br>Web, mobil ve dağıtık backend mimarileri üzerine uçtan uca ürünler geliştiren bir Full-Stack &amp; Mobile Yazılım Geliştiricisiyim.<br><br>Frontend ve mobil tarafta TypeScript, React, Next.js ve React Native (Expo); backend ve veri katmanında Node.js, Express, C# (.NET 8), PostgreSQL, Supabase, Prisma ORM, Redis ve Docker ile çalışıyorum.<br><br>Açık kaynak tarafında <strong>CodeXray</strong> (gerçek zamanlı GitHub AST mimari görselleştirici &amp; sandbox), <strong>SubRadar</strong> (React Native + Express/Prisma abonelik takip platformu) ve <strong>PulsePay</strong> (7 Docker konteynerli .NET 8 + Laravel dağıtık ödeme orkestrasyonu) gibi projeler geliştirdim; ayrıca <strong>Parma</strong> adlı C2C mobil pazaryerinin uçtan uca mimarisini sıfırdan kurdum.<br><br>Remote veya İstanbul Avrupa Yakası hibrit yazılım geliştirme rollerinde değer üretebileceğim ve mühendislik anlamında büyüyebileceğim ekiplere katılmak için açığım."
+            },
+            "interests": {
+              "title": "interests",
+              "description": "<br><strong>Full-Stack Web &amp; Geliştirici Araçları</strong><br>Next.js, TypeScript Compiler API (AST), React Flow, Redis/BullMQ ve Docker ile performanslı web platformları ve geliştirici araçları geliştiriyorum.<br><br><strong>Mobil Uygulama Geliştirme</strong><br>React Native ve Expo ile SubRadar, Parma ve İvmeo gibi iOS/Android çapraz platform ürünler üretiyorum.<br><br><strong>Dağıtık Backend &amp; Veri Mimarisi</strong><br>Node.js/Express, .NET 8, PostgreSQL, MySQL, Prisma ve OpenTelemetry ile ölçeklenebilir, izlenebilir API ve mikroservis mimarileri tasarlıyorum.<br><br><strong>Altyapı &amp; Otomasyon</strong><br>Cloudflare, Vercel, Docker, n8n, Make ve LLM API entegrasyonlarıyla güvenilir yayınlama ve iş akışı otomasyonu kuruyorum."
+            },
+            "education": {
+              "title": "education",
+              "description": "<br><strong>Trakya Üniversitesi</strong><br>Haziran 2024 – Devam Ediyor<br>Bilgisayar Programcılığı (Ön Lisans, Uzaktan Eğitim)<br><br><strong>42 Istanbul (42 Türkiye)</strong><br>Mayıs 2024<br>Yazılım Mühendisliği Programı (Peer-to-Peer, C &amp; Algoritmalar)",
+              "files": {
+                "trakya-universitesi": "Bilgisayar Programcılığı (Uzaktan Eğitim) | Haziran 2024 – Devam Ediyor",
+                "42-istanbul": "Yazılım Mühendisliği Programı | Mayıs 2024"
+              }
+            },
+            "languages": {
+              "title": "languages",
+              "description": "<br>Türkçe: Ana dil<br>İngilizce: Orta seviye (B1–B2 — Teknik Dokümantasyon ve Geliştirme)"
+            }
           }
         },
         "hobbies-info": {
           "title": "hobbies-info",
-          "icon": "icons/info-hobbies.svg",
-          "info": { "focus": { "title": "focus", "description": "<br>Kendi geliştirdiğim uçtan uca projelerle teknik kapasitemi ticari hedeflerle harmanlayarak kalıcı değer üretmeye odaklanıyorum." } }
+          "icon": "/icons/info-hobbies.svg",
+          "info": {
+            "focus": {
+              "title": "focus",
+              "description": "<br>Temiz mimari, gerçek kullanıcı problemleri çözen açık kaynak ürünler ve sürekli mühendislik gelişimi odaklı çalışıyorum."
+            }
+          }
         }
       }
     },
     "contacts": {
-      "direct": { "title": "contacts", "sources": { "email": "halilkolakann@gmail.com", "phone": "+90 552 793 99 87", "website": "halilkolakan.com" } },
-      "social": { "linkedin": { "title": "LinkedIn", "url": "", "user": "LinkedIn" }, "github": { "title": "GitHub", "url": "https://github.com/halilkolakan", "user": "halilkolakan" } }
+      "direct": {
+        "title": "contacts",
+        "sources": {
+          "email": "halilkolakann@gmail.com",
+          "phone": "+90 552 793 99 87",
+          "website": "halilkolakan.com"
+        }
+      },
+      "find_me_also_in": {
+        "title": "find-me-also-in",
+        "sources": {
+          "linkedin": {
+            "title": "LinkedIn",
+            "url": "https://www.linkedin.com/in/halil-kolakan-020980324/",
+            "user": ""
+          },
+          "github": {
+            "title": "GitHub (@halilkolakan)",
+            "url": "https://github.com/halilkolakan",
+            "user": ""
+          },
+          "cv_tr": {
+            "title": "CV İndir (TR · PDF)",
+            "url": "/cv/Halil_Kolakan_CV_TR.pdf",
+            "user": ""
+          },
+          "cv_en": {
+            "title": "Resume Download (EN · PDF)",
+            "url": "/cv/Halil_Kolakan_CV_EN.pdf",
+            "user": ""
+          }
+        }
+      },
+      "social": {
+        "linkedin": {
+          "title": "LinkedIn",
+          "url": "https://www.linkedin.com/in/halil-kolakan-020980324/",
+          "user": "halil-kolakan"
+        },
+        "github": {
+          "title": "GitHub",
+          "url": "https://github.com/halilkolakan",
+          "user": "halilkolakan"
+        }
+      }
     },
-    "gists": {},
+    "snippets": [
+      {
+        "title": "CodeXray — 3-Renkli DFS Döngüsel Bağımlılık Analizi",
+        "file": "ast/circular-dependency.ts",
+        "lang": "TypeScript",
+        "repo": "https://github.com/halilkolakan/codexray",
+        "code": "export function detectCycles(graph: Map<string, string[]>): string[][] {\n  const state = new Map<string, 0 | 1 | 2>(); // 0: unvisited, 1: visiting, 2: done\n  const cycles: string[][] = [];\n\n  const dfs = (node: string, path: string[]) => {\n    state.set(node, 1);\n    for (const dep of graph.get(node) ?? []) {\n      if (state.get(dep) === 1) {\n        cycles.push([...path.slice(path.indexOf(dep)), dep]);\n      } else if (!state.get(dep)) {\n        dfs(dep, [...path, dep]);\n      }\n    }\n    state.set(node, 2);\n  };\n\n  graph.forEach((_, node) => !state.get(node) && dfs(node, [node]));\n  return cycles;\n}"
+      },
+      {
+        "title": "PulsePay — Idempotency-Key Korumalı Atomik Defter İşlemi",
+        "file": "WalletService/LedgerController.cs",
+        "lang": "C# (.NET 8)",
+        "repo": "https://github.com/halilkolakan/pulsepay",
+        "code": "await using var tx = await _db.Database.BeginTransactionAsync(IsolationLevel.Serializable);\nvar existing = await _db.LedgerEntries\n    .AsNoTracking()\n    .FirstOrDefaultAsync(x => x.IdempotencyKey == idempotencyKey);\n\nif (existing is not null) return Ok(existing);\n\n_db.LedgerEntries.Add(new LedgerEntry(idempotencyKey, orderId, amount, \"DEBIT\"));\nawait _db.SaveChangesAsync();\nawait tx.CommitAsync();"
+      },
+      {
+        "title": "SubRadar — Aylık Yinelenen Harcama Özeti",
+        "file": "api/services/analytics.ts",
+        "lang": "TypeScript / Prisma",
+        "repo": "https://github.com/halilkolakan/subradar",
+        "code": "export async function getMonthlyBurnRate(userId: string) {\n  const subs = await prisma.subscription.findMany({\n    where: { userId, isActive: true },\n    select: { amount: true, billingCycle: true, nextBillingDate: true },\n  });\n\n  return subs.reduce((total, sub) => {\n    const monthly = sub.billingCycle === 'YEARLY' ? sub.amount / 12 : sub.amount;\n    return total + monthly;\n  }, 0);\n}"
+      }
+    ],
     "projects": {
-      "1": { "title": "Parma", "category": "Flagship · iOS, Android, Web", "description": "Türkiye pazarında benzeri bulunmayan, dinamik fiyatlandırmalı C2C pazaryeri mobil uygulamasını fikirden ürüne tek başıma geliştirdim.", "highlights": ["Tek kişilik full stack ve product owner rolüyle teknik mimariyi, UI/UX tasarımını ve veritabanı şemasını sıfırdan kurdum.", "React Native ve Expo ile iOS, Android ve Web hedeflerini aynı cross-platform yaklaşımda ele aldım.", "Rekabet avantajı ve fikri hakların korunması nedeniyle uygulamanın çekirdek iş mantığına ait detaylar gizlilik nedeniyle paylaşılmamaktadır."], "img": "", "tech": ["React Native", "Expo", "Supabase", "JavaScript", "TypeScript"], "status": "Kapalı kaynak · Özel proje", "url": "", "featured": true },
-      "2": { "title": "Teknik Servis Web Ağı", "category": "Web Platformu · Geliştirici & Yönetici", "description": "SEO ve ticari satış hedefleriyle kurgulanan teknik servis web platformları ağını geliştirip yönettim; örnek platform: servishemenara.com.tr.", "highlights": ["Cloudflare üzerinden DNS yönlendirmelerini ve güvenlik yapılandırmalarını yaptım.", "Google tracking/analytics etiketlerini entegre ederek ölçülebilir bir web altyapısı kurdum.", "Sayfa ve içerik yapısını arama motoru sıralaması, güvenlik ve ticari dönüşüm hedefleriyle birlikte ele aldım."], "img": "", "tech": ["HTML", "CSS", "JavaScript", "Cloudflare", "SEO"], "status": "Özel proje", "url": "http://servishemenara.com.tr" },
-      "3": { "title": "MyFinancial / FinancialCrm", "category": "Kurumsal Yazılım · C#/.NET", "description": "Finansal veri yönetimi ihtiyaçlarına yönelik kişisel/deneysel bir CRM mimarisi ve FinancialCrm çözüm yapısı geliştirdim.", "highlights": ["C#/.NET ve Visual Studio solution yapısıyla kurumsal yazılım geliştirme pratiği kazandım.", "Proje, mobil ve web ağırlıklı çalışmalarımın yanında finansal süreçler için CRM mimarisi tasarlama deneyimimi gösteriyor.", "Kod ve çözüm yapısı GitHub üzerinde incelenebilir."], "img": "", "tech": ["C#", ".NET"], "status": "GitHub · Açık kaynak", "url": "https://github.com/halilkolakan/MyFinancial" },
-      "4": { "title": "otel-api", "category": "Backend API · JavaScript", "description": "Otel ve rezervasyon alanına yönelik backend API projesi geliştirerek RESTful servis tasarımı ve backend servis geliştirme pratiği yaptım.", "highlights": ["JavaScript tabanlı backend servis yapısı üzerinde çalıştım.", "Otel/rezervasyon alanının ihtiyaçlarına göre API odaklı bir proje kurguladım.", "Proje, backend ve servis katmanı geliştirme pratiğimi somutlaştırıyor."], "img": "", "tech": ["JavaScript", "Node.js"], "status": "GitHub · Açık kaynak", "url": "https://github.com/halilkolakan/otel-api" },
-      "6": { "title": "web / web-site", "category": "Kurumsal Web · HTML/CSS", "description": "Kurumsal ve tanıtım amaçlı web sitesi çalışmaları geliştirerek Alp Teknik'teki 150'den fazla site kurulum deneyimimi somutlaştırdım.", "highlights": ["HTML ve CSS tabanlı kurumsal/tanıtım web çalışmaları geliştirdim.", "Bu çalışmalar, cPanel, SSL sertifikaları ve alan adı yönetimi dahil 150'den fazla web sitesi kurduğum pratikle birlikte değerlendirilmelidir.", "web ve web-site repoları, web geliştirme ve yayınlama süreçlerindeki uygulamalı deneyimimi gösteriyor."], "img": "", "tech": ["HTML", "CSS", "JavaScript"], "status": "GitHub · Açık kaynak", "url": "https://github.com/halilkolakan/web", "links": [{ "label": "web", "url": "https://github.com/halilkolakan/web" }, { "label": "web-site", "url": "https://github.com/halilkolakan/web-site" }] }
+      "1": {
+        "title": "CodeXray",
+        "category": "Flagship · Geliştirici Aracı & Full-Stack",
+        "accent": "#43D9AD",
+        "description": "GitHub depolarının AST bağımlılık grafiğini gerçek zamanlı görselleştiren, döngüsel bağımlılıkları tespit eden ve AI kod incelemesi sunan platform.",
+        "highlights": [
+          "TypeScript Compiler API (AST) + React Flow ile dosya bağımlılık haritası ve 3-renkli DFS döngüsel bağımlılık analizi geliştirdim.",
+          "BullMQ + Redis kuyruk yapısı, Socket.io canlı akış ve izole Docker sandbox ile asenkron analiz mimarisi kurguladım."
+        ],
+        "img": "",
+        "tech": ["Next.js", "TypeScript", "React Flow", "Redis", "Docker", "Gemini AI"],
+        "status": "GitHub · Açık kaynak",
+        "url": "https://github.com/halilkolakan/codexray",
+        "featured": true
+      },
+      "2": {
+        "title": "SubRadar",
+        "category": "Full-Stack Mobil · iOS & Android",
+        "accent": "#4D5BCE",
+        "description": "Tekrarlayan abonelikleri, yenileme tarihlerini ve aylık bütçe dağılımını takip eden tam yığın mobil uygulama ve REST API.",
+        "highlights": [
+          "React Native (Expo) ile iOS/Android arayüzünü ve Node.js/Express + TypeScript backend katmanını uçtan uca tasarladım.",
+          "Prisma ORM ve PostgreSQL üzerinde tip güvenli ilişkisel şema ve harcama analitiği kurdum."
+        ],
+        "img": "",
+        "tech": ["React Native", "Expo", "TypeScript", "Node.js", "Prisma", "PostgreSQL"],
+        "status": "GitHub · Açık kaynak",
+        "url": "https://github.com/halilkolakan/subradar"
+      },
+      "3": {
+        "title": "PulsePay",
+        "category": "Mikroservis & Dağıtık Mimari · .NET 8",
+        "accent": "#FEA55F",
+        "description": "7 Docker konteyneri üzerinde çalışan çok dilli (polyglot) dağıtık sipariş, cüzdan ve ödeme orkestrasyon platformu.",
+        "highlights": [
+          ".NET 8 BFF Gateway, WebSocket akışı, Laravel/MySQL (lockForUpdate) sipariş servisi ve .NET 8/PostgreSQL cüzdan servisini birleştirdim.",
+          "Idempotency-Key korumalı atomik DEBIT/CREDIT işlemleri ve OpenTelemetry + Jaeger dağıtık izleme entegre ettim."
+        ],
+        "img": "",
+        "tech": ["C#", ".NET 8", "Docker", "PostgreSQL", "MySQL", "WebSockets"],
+        "status": "GitHub · Açık kaynak",
+        "url": "https://github.com/halilkolakan/pulsepay"
+      },
+      "4": {
+        "title": "Parma",
+        "category": "Kişisel Ürün · iOS, Android & Web",
+        "accent": "#E99287",
+        "description": "Dinamik fiyatlandırma akışına sahip C2C mobil pazaryeri uygulamasını fikirden üretime tek başıma geliştirdim.",
+        "highlights": [
+          "React Native, Expo ve TypeScript ile iOS, Android ve Web için ortak kod tabanı ve modüler arayüz mimarisi kurdum.",
+          "Supabase (PostgreSQL, Auth, Row-Level Security) üzerinde güvenli veri katmanı tasarladım."
+        ],
+        "img": "",
+        "tech": ["React Native", "Expo", "TypeScript", "Supabase", "PostgreSQL"],
+        "status": "Kişisel ürün · Özel repo",
+        "url": ""
+      },
+      "5": {
+        "title": "İvmeo",
+        "category": "Mobil & AI · React Native",
+        "accent": "#C98BDF",
+        "description": "Davranışsal UX prensipleri ve Google Gemini 2.5 Flash destekli akıllı odaklanma ve erteleme karşıtı mobil planlayıcı.",
+        "highlights": [
+          "Expo Router, Zustand ve React Native Reanimated ile akıcı mobil etkileşimler ve yerel veri kalıcılığı oluşturdum.",
+          "Gemini API ile kullanıcı görevlerini küçük, uygulanabilir adımlara bölen akıllı akış geliştirdim."
+        ],
+        "img": "",
+        "tech": ["React Native", "Expo", "TypeScript", "Zustand", "Gemini AI"],
+        "status": "GitHub · Açık kaynak",
+        "url": "https://github.com/halilkolakan/ivmeo"
+      },
+      "6": {
+        "title": "Teknik Servis Web Ağı",
+        "category": "Ticari Web & Altyapı · 150+ Site",
+        "accent": "#60A5FA",
+        "description": "Alp Teknik bünyesinde SEO, performans ve ticari dönüşüm odaklı kurgulanan teknik servis web platformları ağı.",
+        "highlights": [
+          "Cloudflare DNS/SSL güvenlik politikaları, önbellekleme ve Google Tag Manager dönüşüm ölçümlemesi entegre ettim.",
+          "150'den fazla ticari sitenin cPanel kurulum, alan adı ve teknik SEO operasyonlarını yönettim."
+        ],
+        "img": "",
+        "tech": ["HTML", "CSS", "JavaScript", "Cloudflare", "SEO"],
+        "status": "Ticari platform",
+        "url": "https://servishemenara.com.tr"
+      }
     }
   },
   "en": {
     "name": "Halil Kolakan",
     "logo_name": "halil-kolakan",
-    "role": "Frontend & Mobile Developer",
-    "metaDescription": "Halil Kolakan is a Full Stack Developer experienced in frontend and mobile development, SEO, automation, and software architecture.",
+    "role": "Full-Stack & Mobile Developer",
+    "metaDescription": "Halil Kolakan — Full-Stack & Mobile Developer building end-to-end web, cross-platform mobile, and distributed backend applications with TypeScript, React, Next.js, React Native, Node.js, .NET 8, and PostgreSQL.",
+    "cvUrl": "/cv/Halil_Kolakan_CV_EN.pdf",
     "about": {
       "sections": {
         "professional-info": {
           "title": "professional-info",
-          "icon": "icons/info-professional.svg",
+          "icon": "/icons/info-professional.svg",
           "info": {
-            "experience": { "title": "experience", "description": "<br>A Full Stack Developer producing innovative solutions for web and mobile platforms, with experience in SEO, automation, and software architecture. Through commercial web projects at Alp Teknik and software mentoring roles at Gungoren Municipality, I can manage the complete lifecycle of turning an idea into a product. I focus on creating lasting value by combining my technical capabilities with commercial goals through end-to-end projects." },
-            "hard-skills": { "title": "hard-skills", "description": "<br><strong>Languages and Frontend/Mobile</strong><br><strong>TypeScript</strong>, <strong>JavaScript</strong>, <strong>HTML</strong>, <strong>CSS</strong>, <strong>React Native</strong>, <strong>Expo</strong>.<br><br><strong>Backend and Architecture</strong><br><strong>Node.js</strong>, <strong>PostgreSQL</strong>, <strong>Supabase</strong>, <strong>Prisma ORM</strong>.<br><br><strong>DevOps & Infrastructure</strong><br><strong>cPanel</strong>, <strong>SSL Management</strong>, <strong>Vercel</strong>, <strong>Cloudflare</strong>, <strong>Git/GitHub</strong>.<br><br><strong>Automation & Custom Tools</strong><br><strong>Make</strong>, <strong>n8n</strong>, <strong>OpenAI API</strong>, <strong>GoLogin</strong>, <strong>GitHub Copilot</strong> (Architecture Design).<br><br><strong>Growth and Marketing</strong><br><strong>SEO</strong>, <strong>Google Ads</strong>, <strong>Web Analytics</strong>." },
-            "soft-skills": { "title": "soft-skills", "description": "<br>Problem Solving, Rapid Solution Development, Teamwork, Leadership, Attention to Detail, Time Management." },
-            "work-experience": { "title": "work-experience", "description": "<br>Gungoren Municipality | 2025 - 2026<br>Supported software processes within the municipality and carried out mentoring activities.<br><br>Alp Teknik | 2026 - 2026<br>Set up more than 150 websites end to end, including server configuration, SSL certificate installation, and domain management through cPanel. Managed Google Ads campaigns and applied SEO strategies for organic growth. Integrated the tools required to automate business processes." }
+            "experience": {
+              "title": "experience",
+              "description": "<br>I build end-to-end web, cross-platform mobile, and distributed backend applications using TypeScript, React, Next.js, React Native (Expo), Node.js, C# (.NET 8), and PostgreSQL. Previously, I managed end-to-end deployment, Cloudflare/SSL infrastructure, technical SEO, and workflow automation for 150+ commercial websites at Alp Teknik, and supported software development and mentorship at Gungoren Municipality's ALT+TAB Incubation Center."
+            },
+            "hard-skills": {
+              "title": "hard-skills",
+              "description": "<br><strong>Languages</strong><br><strong>TypeScript</strong>, <strong>JavaScript (ES6+)</strong>, <strong>C#</strong>, <strong>SQL</strong>, <strong>HTML5</strong>, <strong>CSS3</strong>.<br><br><strong>Frontend &amp; Mobile</strong><br><strong>React</strong>, <strong>Next.js</strong>, <strong>React Native</strong>, <strong>Expo</strong>, <strong>Zustand</strong>, <strong>React Flow</strong>.<br><br><strong>Backend &amp; Databases</strong><br><strong>Node.js</strong>, <strong>Express.js</strong>, <strong>.NET 8</strong>, <strong>REST APIs</strong>, <strong>WebSockets (Socket.io)</strong>, <strong>PostgreSQL</strong>, <strong>MySQL</strong>, <strong>Supabase</strong>, <strong>Prisma ORM</strong>, <strong>Redis</strong>, <strong>BullMQ</strong>.<br><br><strong>DevOps &amp; Infrastructure</strong><br><strong>Docker</strong>, <strong>Git/GitHub</strong>, <strong>Vercel</strong>, <strong>Cloudflare</strong> (DNS, SSL/TLS), <strong>cPanel</strong>, <strong>OpenTelemetry</strong>.<br><br><strong>Automation &amp; AI</strong><br><strong>OpenAI API</strong>, <strong>Google Gemini API</strong>, <strong>n8n</strong>, <strong>Make</strong>, <strong>Technical SEO</strong>, <strong>Google Analytics</strong>, <strong>Google Ads</strong>."
+            },
+            "soft-skills": {
+              "title": "soft-skills",
+              "description": "<br>Problem Solving, Fast Learning, Systems Thinking, Teamwork, Mentorship, Attention to Detail, and Time Management."
+            },
+            "work-experience": {
+              "title": "work-experience",
+              "description": "<br><strong>Alp Teknik — Web Developer</strong><br>Jan 2026 – Jul 2026 | Istanbul, Turkey<br>• Deployed and maintained 150+ commercial websites end-to-end, managing cPanel server configurations, domain routing, and SSL certificates.<br>• Configured Cloudflare DNS/security policies, Google Tag Manager, technical SEO, and Google Ads across commercial service web networks.<br>• Automated repetitive operational workflows with n8n, Make, and OpenAI API integrations.<br><br><strong>Gungoren Municipality (ALT+TAB Incubation Center) — Software Support &amp; Mentor (Part-Time)</strong><br>May 2025 – Feb 2026 | Istanbul, Turkey<br>• Supported internal software initiatives through the Istanbul Governorship placement program at ALT+TAB Incubation Center.<br>• Mentored participants in software fundamentals, debugging, and hands-on project development."
+            }
           }
         },
         "personal-info": {
           "title": "personal-info",
-          "icon": "icons/info-personal.svg",
+          "icon": "/icons/info-personal.svg",
           "info": {
-            "bio": { "title": "bio", "description": "<br>I am a Full Stack Developer building solutions for web and mobile platforms. I work with TypeScript, JavaScript, HTML, CSS, and C# on the frontend, and Node.js, PostgreSQL, Supabase, and Prisma ORM on the backend and database layer. As a React Native mobile application developer, I use Expo and Supabase to turn ideas into end-to-end products.<br><br>My featured project is Parma, a C2C marketplace mobile application with dynamic pricing and no equivalent in the Turkish market. I built its technical architecture, interface design, and database structure from scratch on my own using React Native, Expo, Supabase, JavaScript, and TypeScript. The details of its business logic remain confidential for competitive reasons.<br><br>At Alp Teknik, I set up more than 150 websites end to end through cPanel, including SSL certificates and domain management. I managed Google Ads campaigns, applied SEO strategies for organic growth, and integrated tools that automate business processes. This experience allows me to contribute across development, SEO strategy, digital growth, and operational infrastructure.<br><br>At Gungoren Municipality, I supported software processes and carried out mentoring activities. I am currently studying Computer Programming through distance education at Trakya University; my Software Development Program at 42 Istanbul is on hold." },
-            "interests": { "title": "interests", "description": "<br><strong>Mobile Application Development</strong><br>I build end-to-end mobile products for iOS, Android, and Web with React Native and Expo, including Parma.<br><br><strong>Backend & Database</strong><br>I build APIs, data models, and application infrastructure with Node.js, PostgreSQL, Supabase, and Prisma ORM. My otel-api project on GitHub demonstrates backend API work for the hotel and reservation domain.<br><br><strong>Web Infrastructure & DevOps</strong><br>I manage server, security, DNS, and deployment workflows with cPanel, SSL, Cloudflare, and Vercel. At Alp Teknik, I set up more than 150 websites end to end.<br><br><strong>Automation</strong><br>I develop integrations and workflow automation with Make, n8n, and the OpenAI API to reduce repetitive operational work.<br><br><strong>Digital Growth</strong><br>I combine SEO, Google Ads management, and Web Analytics with technical service platforms and commercial sales goals.<br><br><strong>GitHub & Project Foundations</strong><br>The MyFinancial C#/.NET financial CRM, project-base JavaScript boilerplate, otel-api JavaScript backend API, and web-site and web HTML projects on my halilkolakan GitHub profile demonstrate hands-on frontend and backend work with C#/.NET, JavaScript, and HTML/CSS." },
-            "education": { "title": "education", "description": "<br>Trakya University<br>08/2024 - Present<br>Computer Programming (Distance Education)<br><br>42 Istanbul<br>04/2024 - On Hold<br>Software Development Program", "files": { "trakya-universitesi": "Computer Programming (Distance Education) | 08/2024 - Present", "42-istanbul": "Software Development Program | 04/2024 - On Hold" } },
-            "languages": { "title": "languages", "description": "<br>Turkish: Native language<br>English: Intermediate" }
+            "bio": {
+              "title": "bio",
+              "description": "<br>I am a Full-Stack &amp; Mobile Software Developer focused on shipping end-to-end web, mobile, and distributed backend products.<br><br>On the frontend and mobile side I work with TypeScript, React, Next.js, and React Native (Expo); on the backend and data layer I use Node.js, Express, C# (.NET 8), PostgreSQL, Supabase, Prisma ORM, Redis, and Docker.<br><br>My recent open-source work includes <strong>CodeXray</strong> (real-time GitHub AST architecture visualizer &amp; sandbox), <strong>SubRadar</strong> (React Native + Express/Prisma subscription tracker), and <strong>PulsePay</strong> (7-container .NET 8 + Laravel distributed payment orchestration), alongside <strong>Parma</strong>, a cross-platform C2C marketplace mobile app built solo from scratch.<br><br>Open to Remote or Istanbul (European Side) Hybrid Junior Full-Stack, Frontend, Backend, or Mobile Developer roles."
+            },
+            "interests": {
+              "title": "interests",
+              "description": "<br><strong>Full-Stack Web &amp; Developer Tools</strong><br>Building interactive developer tools and web platforms with Next.js, TypeScript Compiler API (AST), React Flow, Redis/BullMQ, and Docker.<br><br><strong>Cross-Platform Mobile Engineering</strong><br>Shipping iOS and Android apps like SubRadar, Parma, and Ivmeo with React Native and Expo.<br><br><strong>Distributed Backend &amp; Data Architecture</strong><br>Designing observable APIs and microservices with Node.js/Express, .NET 8, PostgreSQL, MySQL, Prisma, and OpenTelemetry.<br><br><strong>Infrastructure &amp; Automation</strong><br>Reliable deployments and operational workflows using Cloudflare, Vercel, Docker, n8n, Make, and LLM APIs."
+            },
+            "education": {
+              "title": "education",
+              "description": "<br><strong>Trakya University</strong><br>Jun 2024 – Present<br>Associate Degree in Computer Programming (Distance Education)<br><br><strong>42 Istanbul (42 Turkey)</strong><br>May 2024<br>Software Engineering Program (Peer-to-Peer, C &amp; Algorithms)",
+              "files": {
+                "trakya-university": "Computer Programming (Distance Education) | Jun 2024 – Present",
+                "42-istanbul": "Software Engineering Program | May 2024"
+              }
+            },
+            "languages": {
+              "title": "languages",
+              "description": "<br>Turkish: Native<br>English: Intermediate (B1–B2 — Technical Documentation &amp; Development)"
+            }
           }
         },
         "hobbies-info": {
           "title": "hobbies-info",
-          "icon": "icons/info-hobbies.svg",
-          "info": { "focus": { "title": "focus", "description": "<br>I focus on creating lasting value by combining my technical capabilities with commercial goals through end-to-end projects." } }
+          "icon": "/icons/info-hobbies.svg",
+          "info": {
+            "focus": {
+              "title": "focus",
+              "description": "<br>Focused on clean architecture, open-source developer tools, and building reliable software products."
+            }
+          }
         }
       }
     },
     "contacts": {
-      "direct": { "title": "contacts", "sources": { "email": "halilkolakann@gmail.com", "phone": "+90 552 793 99 87", "website": "halilkolakan.com" } },
-      "social": { "linkedin": { "title": "LinkedIn", "url": "", "user": "LinkedIn" }, "github": { "title": "GitHub", "url": "https://github.com/halilkolakan", "user": "halilkolakan" } }
+      "direct": {
+        "title": "contacts",
+        "sources": {
+          "email": "halilkolakann@gmail.com",
+          "phone": "+90 552 793 99 87",
+          "website": "halilkolakan.com"
+        }
+      },
+      "find_me_also_in": {
+        "title": "find-me-also-in",
+        "sources": {
+          "linkedin": {
+            "title": "LinkedIn",
+            "url": "https://www.linkedin.com/in/halil-kolakan-020980324/",
+            "user": ""
+          },
+          "github": {
+            "title": "GitHub (@halilkolakan)",
+            "url": "https://github.com/halilkolakan",
+            "user": ""
+          },
+          "cv_en": {
+            "title": "Download Resume (EN · PDF)",
+            "url": "/cv/Halil_Kolakan_CV_EN.pdf",
+            "user": ""
+          },
+          "cv_tr": {
+            "title": "CV İndir (TR · PDF)",
+            "url": "/cv/Halil_Kolakan_CV_TR.pdf",
+            "user": ""
+          }
+        }
+      },
+      "social": {
+        "linkedin": {
+          "title": "LinkedIn",
+          "url": "https://www.linkedin.com/in/halil-kolakan-020980324/",
+          "user": "halil-kolakan"
+        },
+        "github": {
+          "title": "GitHub",
+          "url": "https://github.com/halilkolakan",
+          "user": "halilkolakan"
+        }
+      }
     },
-    "gists": {},
+    "snippets": [
+      {
+        "title": "CodeXray — 3-Color DFS Circular Dependency Detection",
+        "file": "ast/circular-dependency.ts",
+        "lang": "TypeScript",
+        "repo": "https://github.com/halilkolakan/codexray",
+        "code": "export function detectCycles(graph: Map<string, string[]>): string[][] {\n  const state = new Map<string, 0 | 1 | 2>(); // 0: unvisited, 1: visiting, 2: done\n  const cycles: string[][] = [];\n\n  const dfs = (node: string, path: string[]) => {\n    state.set(node, 1);\n    for (const dep of graph.get(node) ?? []) {\n      if (state.get(dep) === 1) {\n        cycles.push([...path.slice(path.indexOf(dep)), dep]);\n      } else if (!state.get(dep)) {\n        dfs(dep, [...path, dep]);\n      }\n    }\n    state.set(node, 2);\n  };\n\n  graph.forEach((_, node) => !state.get(node) && dfs(node, [node]));\n  return cycles;\n}"
+      },
+      {
+        "title": "PulsePay — Idempotency-Protected Atomic Ledger Entry",
+        "file": "WalletService/LedgerController.cs",
+        "lang": "C# (.NET 8)",
+        "repo": "https://github.com/halilkolakan/pulsepay",
+        "code": "await using var tx = await _db.Database.BeginTransactionAsync(IsolationLevel.Serializable);\nvar existing = await _db.LedgerEntries\n    .AsNoTracking()\n    .FirstOrDefaultAsync(x => x.IdempotencyKey == idempotencyKey);\n\nif (existing is not null) return Ok(existing);\n\n_db.LedgerEntries.Add(new LedgerEntry(idempotencyKey, orderId, amount, \"DEBIT\"));\nawait _db.SaveChangesAsync();\nawait tx.CommitAsync();"
+      },
+      {
+        "title": "SubRadar — Monthly Recurring Spend Aggregation",
+        "file": "api/services/analytics.ts",
+        "lang": "TypeScript / Prisma",
+        "repo": "https://github.com/halilkolakan/subradar",
+        "code": "export async function getMonthlyBurnRate(userId: string) {\n  const subs = await prisma.subscription.findMany({\n    where: { userId, isActive: true },\n    select: { amount: true, billingCycle: true, nextBillingDate: true },\n  });\n\n  return subs.reduce((total, sub) => {\n    const monthly = sub.billingCycle === 'YEARLY' ? sub.amount / 12 : sub.amount;\n    return total + monthly;\n  }, 0);\n}"
+      }
+    ],
     "projects": {
-      "1": { "title": "Parma", "category": "Flagship · iOS, Android, Web", "description": "I developed a C2C marketplace mobile application with dynamic pricing, taking it from idea to product independently for the Turkish market.", "highlights": ["As the sole full stack developer and product owner, I built the technical architecture, UI/UX design, and database schema from scratch.", "I used React Native and Expo to cover iOS, Android, and Web through a cross-platform approach.", "The core business logic is not publicly detailed to protect competitive advantage and intellectual property."], "img": "", "tech": ["React Native", "Expo", "Supabase", "JavaScript", "TypeScript"], "status": "Closed source · Private project", "url": "", "featured": true },
-      "2": { "title": "Technical Service Web Network", "category": "Web Platform · Developer & Manager", "description": "I developed and managed a network of technical service web platforms built around SEO and commercial sales goals, including servishemenara.com.tr.", "highlights": ["Configured DNS routing and security settings through Cloudflare.", "Integrated Google tracking and analytics tags to support measurable web operations.", "Approached page and content structure together with search ranking, security, and commercial conversion goals."], "img": "", "tech": ["HTML", "CSS", "JavaScript", "Cloudflare", "SEO"], "status": "Private project", "url": "http://servishemenara.com.tr" },
-      "3": { "title": "MyFinancial / FinancialCrm", "category": "Enterprise Software · C#/.NET", "description": "I developed a personal/experimental CRM architecture and FinancialCrm solution structure for financial data management needs.", "highlights": ["Worked with C#/.NET and a Visual Studio solution structure as practice for enterprise software development.", "The project represents CRM architecture experience for financial processes alongside my mobile and web work.", "The code and solution structure can be reviewed on GitHub."], "img": "", "tech": ["C#", ".NET"], "status": "GitHub · Open source", "url": "https://github.com/halilkolakan/MyFinancial" },
-      "4": { "title": "otel-api", "category": "Backend API · JavaScript", "description": "I developed a backend API project for the hotel and reservation domain as practical work in RESTful service design and backend development.", "highlights": ["Worked on a JavaScript-based backend service structure.", "Designed the project around API needs in the hotel and reservation domain.", "The project demonstrates practical experience with backend and service-layer development."], "img": "", "tech": ["JavaScript", "Node.js"], "status": "GitHub · Open source", "url": "https://github.com/halilkolakan/otel-api" },
-      "6": { "title": "web / web-site", "category": "Corporate Web · HTML/CSS", "description": "I developed corporate and promotional website projects that represent the hands-on web work behind my experience setting up more than 150 websites at Alp Teknik.", "highlights": ["Built HTML and CSS-based corporate and promotional web projects.", "These projects connect to practical work configuring more than 150 websites, including cPanel, SSL certificates, and domain management.", "The web and web-site repositories demonstrate applied experience across web development and publishing workflows."], "img": "", "tech": ["HTML", "CSS", "JavaScript"], "status": "GitHub · Open source", "url": "https://github.com/halilkolakan/web", "links": [{ "label": "web", "url": "https://github.com/halilkolakan/web" }, { "label": "web-site", "url": "https://github.com/halilkolakan/web-site" }] }
+      "1": {
+        "title": "CodeXray",
+        "category": "Flagship · Developer Tool & Full-Stack",
+        "accent": "#43D9AD",
+        "description": "Real-time GitHub architecture visualizer, TypeScript AST dependency graph analyzer, circular dependency detector, and AI code reviewer.",
+        "highlights": [
+          "Built AST parsing with the TypeScript Compiler API, interactive React Flow graphs, and 3-color DFS circular dependency detection.",
+          "Engineered async analysis pipelines with BullMQ + Redis, Socket.io live streaming, and isolated Docker sandboxes."
+        ],
+        "img": "",
+        "tech": ["Next.js", "TypeScript", "React Flow", "Redis", "Docker", "Gemini AI"],
+        "status": "GitHub · Open source",
+        "url": "https://github.com/halilkolakan/codexray",
+        "featured": true
+      },
+      "2": {
+        "title": "SubRadar",
+        "category": "Full-Stack Mobile · iOS & Android",
+        "accent": "#4D5BCE",
+        "description": "Cross-platform mobile app and REST API for tracking recurring subscriptions, renewal dates, and monthly budget analytics.",
+        "highlights": [
+          "Designed and built the React Native (Expo) mobile client paired with a modular Node.js, Express, and TypeScript backend.",
+          "Modeled type-safe relational schemas in PostgreSQL using Prisma ORM for recurring billing calculations."
+        ],
+        "img": "",
+        "tech": ["React Native", "Expo", "TypeScript", "Node.js", "Prisma", "PostgreSQL"],
+        "status": "GitHub · Open source",
+        "url": "https://github.com/halilkolakan/subradar"
+      },
+      "3": {
+        "title": "PulsePay",
+        "category": "Microservices & Distributed Systems · .NET 8",
+        "accent": "#FEA55F",
+        "description": "Polyglot distributed order, wallet, and payment orchestration platform running across 7 Docker containers.",
+        "highlights": [
+          "Combined a .NET 8 BFF Gateway, raw WebSocket streaming, Laravel/MySQL (lockForUpdate) orders, and a .NET 8/PostgreSQL ledger.",
+          "Implemented Idempotency-Key protected atomic DEBIT/CREDIT entries with OpenTelemetry + Jaeger distributed tracing."
+        ],
+        "img": "",
+        "tech": ["C#", ".NET 8", "Docker", "PostgreSQL", "MySQL", "WebSockets"],
+        "status": "GitHub · Open source",
+        "url": "https://github.com/halilkolakan/pulsepay"
+      },
+      "4": {
+        "title": "Parma",
+        "category": "Personal Product · iOS, Android & Web",
+        "accent": "#E99287",
+        "description": "Cross-platform C2C mobile marketplace with dynamic pricing workflows, architected and built solo from scratch.",
+        "highlights": [
+          "Built a shared React Native, Expo, and TypeScript codebase targeting iOS, Android, and Web.",
+          "Designed relational data flows, authentication, and Row-Level Security policies on Supabase/PostgreSQL."
+        ],
+        "img": "",
+        "tech": ["React Native", "Expo", "TypeScript", "Supabase", "PostgreSQL"],
+        "status": "Personal product · Private repo",
+        "url": ""
+      },
+      "5": {
+        "title": "İvmeo",
+        "category": "Mobile & AI · React Native",
+        "accent": "#C98BDF",
+        "description": "Behavioral-UX and Google Gemini 2.5 Flash powered focus planner designed to reduce procrastination.",
+        "highlights": [
+          "Crafted smooth mobile interactions using Expo Router, Zustand, and React Native Reanimated.",
+          "Integrated Gemini API workflows to break complex tasks into concrete, actionable micro-steps."
+        ],
+        "img": "",
+        "tech": ["React Native", "Expo", "TypeScript", "Zustand", "Gemini AI"],
+        "status": "GitHub · Open source",
+        "url": "https://github.com/halilkolakan/ivmeo"
+      },
+      "6": {
+        "title": "Technical Service Web Network",
+        "category": "Commercial Web & Infra · 150+ Sites",
+        "accent": "#60A5FA",
+        "description": "SEO- and conversion-driven network of commercial service web platforms built and managed at Alp Teknik.",
+        "highlights": [
+          "Configured Cloudflare DNS/SSL security policies, caching rules, and Google Tag Manager conversion tracking.",
+          "Managed cPanel deployments, domain routing, and technical SEO across 150+ commercial websites."
+        ],
+        "img": "",
+        "tech": ["HTML", "CSS", "JavaScript", "Cloudflare", "SEO"],
+        "status": "Commercial platform",
+        "url": "https://servishemenara.com.tr"
+      }
     }
   }
 }

@@ -31,7 +31,7 @@ export default defineNuxtConfig({
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         { name: 'description', content: config.metaDescription },
         { name: 'author', content: config.name },
-        { name: 'keywords', content: 'Halil Kolakan, Full Stack Developer, frontend, mobil uygulama, React Native, TypeScript, Node.js, SEO' },
+        { name: 'keywords', content: 'Halil Kolakan, Full-Stack Developer, Mobile Developer, TypeScript, React, Next.js, React Native, Node.js, .NET 8, PostgreSQL, Docker' },
         { name: 'robots', content: 'index, follow' },
         { property: 'og:type', content: 'website' },
         { property: 'og:site_name', content: config.name },

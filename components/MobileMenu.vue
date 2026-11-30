@@ -3,77 +3,73 @@
 
     <!-- header -->
     <div id="mobile-header" class="w-full h-16 flex justify-between items-center">
-      <NuxtLink class="text-menu-text font-fira_retina flex h-full items-center mx-5" to="/" @click="goHome()">
+      <NuxtLink class="text-menu-text font-fira_retina flex h-full items-center mx-5" to="/" @click="closeMenu">
         {{ content.logo_name }}
       </NuxtLink>
-      <img src="/icons/burger.svg" alt="Open menu" v-if="!menuOpen" @click="toggleMobileMenu()"
-        class="w-5 h-5 mx-5 my-auto" />
-      <img src="/icons/burger-close.svg" alt="Closed menu" v-else @click="toggleMobileMenu()"
-        name="icon-park-outline:close" class="w-5 h-5 mx-5 my-auto" />
+      <div class="flex items-center gap-3 mr-5">
+        <button
+          type="button"
+          class="text-xs font-fira_retina text-menu-text border border-[#1E2D3D] rounded px-2.5 py-1 hover:text-white"
+          @click="setLocale(locale === 'tr' ? 'en' : 'tr')"
+        >
+          {{ locale === 'tr' ? 'EN' : 'TR' }}
+        </button>
+        <button type="button" :aria-label="menuOpen ? 'Close menu' : 'Open menu'" @click="toggleMobileMenu">
+          <img v-if="!menuOpen" src="/icons/burger.svg" alt="Open menu" class="w-5 h-5" />
+          <img v-else src="/icons/burger-close.svg" alt="Close menu" class="w-5 h-5" />
+        </button>
+      </div>
     </div>
 
     <!-- mobile menu -->
-    <div id="menu" class="bg-mobile-menu-blue z-10 hidden">
-      <NuxtLink id="nav-link-mobile" to="/" :class="{ active: isActive('/') }" @click="toggleMobileMenu()">
+    <div v-show="menuOpen" id="menu" class="bg-mobile-menu-blue z-10">
+      <NuxtLink id="nav-link-mobile" to="/" :class="{ active: isActive('/') }" @click="closeMenu">
         _{{ text.navigation.hello }}
       </NuxtLink>
 
-      <NuxtLink id="nav-link-mobile" to="/about-me" :class="{ active: isActive('/about-me') }"
-        @click="toggleMobileMenu()">
+      <NuxtLink id="nav-link-mobile" to="/about-me" :class="{ active: isActive('/about-me') }" @click="closeMenu">
         _{{ text.navigation.about }}
       </NuxtLink>
 
-      <NuxtLink id="nav-link-mobile" to="/projects" :class="{ active: isActive('/projects') }"
-        @click="toggleMobileMenu()">
+      <NuxtLink id="nav-link-mobile" to="/projects" :class="{ active: isActive('/projects') }" @click="closeMenu">
         _{{ text.navigation.projects }}
       </NuxtLink>
 
-      <NuxtLink id="nav-link-mobile" to="/contact-me" :class="{ active: isActive('/contact-me') }"
-        @click="toggleMobileMenu()">
+      <NuxtLink id="nav-link-mobile" to="/contact-me" :class="{ active: isActive('/contact-me') }" @click="closeMenu">
         _{{ text.navigation.contact }}
       </NuxtLink>
+
+      <a
+        id="nav-link-mobile"
+        :href="content.cvUrl"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="text-greenfy"
+        @click="closeMenu"
+      >
+        _{{ text.downloadCv }}
+      </a>
     </div>
 
   </div>
 </template>
 
 <script setup>
-import { ref } from 'vue';
+import { ref } from 'vue'
 
-const { locale, content, text, setLocale } = usePortfolio();
+const { locale, content, text, setLocale } = usePortfolio()
+const currentRoute = useRoute()
+const menuOpen = ref(false)
 
-const menuOpen = ref(false);
+function toggleMobileMenu() {
+  menuOpen.value = !menuOpen.value
+}
 
-function toggleMobileMenu(){
-  menuOpen.value = !menuOpen.value;
+function closeMenu() {
+  menuOpen.value = false
+}
 
-  const menu = document.getElementById('menu');
-  menu.classList.toggle('hidden');
-
-  const page = document.getElementsByTagName('main')[0];
-  // Hide / show section
-  if (page.style.display === 'none') {
-    page.style.display = 'flex';
-  } else {
-    page.style.display = 'none';
-  }
-};
-
-function goHome(){
-  const menu = document.getElementById('menu');
-  if (!menu.classList.contains('hidden')) {
-    menu.classList.toggle('hidden');
-    document.getElementsByTagName('main')[0].style.display = 'flex';
-    menuOpen.value = !menuOpen.value;
-  }
-};
-
-const currentRoute = useRoute();
-
-const isActive = (route) => {
-  return route === currentRoute.path;
-};
-
+const isActive = (route) => route === currentRoute.path
 </script>
 
 <style>
@@ -87,6 +83,6 @@ const isActive = (route) => {
 }
 
 #nav-link-mobile.active {
-  color: white
+  color: white;
 }
 </style>
