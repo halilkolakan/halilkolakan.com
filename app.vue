@@ -16,12 +16,14 @@ const pageNames = {
     '/about-me': 'Hakkımda',
     '/projects': 'Projeler',
     '/contact-me': 'İletişim',
+    '/links': 'Linkler & Hizmetler',
   },
   en: {
     '/': 'Home',
     '/about-me': 'About',
     '/projects': 'Projects',
     '/contact-me': 'Contact',
+    '/links': 'Links & Services',
   },
 }
 
